@@ -1,8 +1,4 @@
-// ===============================
-// Portfolio JavaScript
-// ===============================
 
-// Welcome Message
 window.addEventListener("load", () => {
     console.log("Welcome to Jyothi's Portfolio!");
 });
@@ -38,14 +34,9 @@ window.addEventListener("scroll", () => {
 
     });
 
+    // use a CSS class (not inline color) so the :hover color still works
     navLinks.forEach(link => {
-
-        link.style.color = "white";
-
-        if (link.getAttribute("href") === "#" + current) {
-            link.style.color = "cyan";
-        }
-
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
     });
 
 });
